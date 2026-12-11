@@ -55,7 +55,7 @@ docker run \
 ```
 
 ## How to use
-- Take a look at `test.d/` and you should get the general idea
+- Take a look at `test.d/README.md` and you should get the general idea
 - There is an informal spec at `routes.md` as well as a formal `openapi.yaml`
 > [!WARNING]
 > The formal spec is only updated (with AI) before every major release, look at the informal
