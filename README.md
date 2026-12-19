@@ -2,7 +2,13 @@
 
 ![Horrible looking logo](logo.png)
 
-SourceFlame is a minimal git server written in [Golong](https://go.dev)
+SourceFlame is a minimal [git server](https://tms-outsource.com/blog/posts/what-is-a-remote-repository/) written in [Golong](https://go.dev)
+
+## What it handles
+- User management
+- Remote git repository (over HTTP)
+- Small web UI
+- PRs (unfinished)
 
 > [!NOTE]
 > This is a rewrite of [SourceFlameBackend](https://github.com/Ankumeah/SourceFlameBackend).

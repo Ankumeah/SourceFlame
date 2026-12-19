@@ -15,7 +15,7 @@ var v4 = migration{
         url         TEXT  NOT NULL,
         status      TEXT  NOT NULL      CHECK (status IN ('approved', 'rejected', 'pending')),
 
-        FOREIGN KEY (repo, repo_owner) REFERENCES repo(name, owner)
+        FOREIGN KEY (repo, repo_owner) REFERENCES repos(name, owner)
       );
     `,
 	},

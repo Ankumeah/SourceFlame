@@ -5,11 +5,11 @@ var v3 = migration{
 	version: 3,
 	queries: []string{
 		`
-      ALTER TABLE users
-      DROP COLUMN email;
+      DROP INDEX users_email_unique;
     `,
 		`
-      DROP INDEX users_email_unique;
+      ALTER TABLE users
+      DROP COLUMN email;
     `,
 	},
 }
